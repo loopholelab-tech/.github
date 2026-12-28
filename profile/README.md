@@ -20,6 +20,7 @@ loopholelab is a research lab. It records every new launch, scores what it sees,
 |---|---|
 | [track-record](https://github.com/loopholelab-tech/track-record) | Every call the system made, with its result. Updated every hour. |
 | [studies](https://github.com/loopholelab-tech/studies) | The research studies: code, frozen rules and readouts, failures included. |
+| [signals-archive](https://github.com/loopholelab-tech/signals-archive) | Every card the system sent, with what the coin did afterwards. Updated daily. |
 | [research](https://github.com/loopholelab-tech/research) | How the lab works: method, architecture, test protocols, results and cases. |
 
 ## How it works
